@@ -1,0 +1,24 @@
+id,kind,payload_masked,expected,source,notes
+real_01,real_upi,upi://pay?pa=xxxx@upi&pn=<name>,legit,market shop QR photo,
+real_02,real_upi,upi://pay?pa=xxxx@okaxis&pn=<name>&aid=<v>,legit,market shop QR photo,
+real_03,real_undecodable,,legit,market shop QR photo,"Photo has glare, tape creases and a dense code; nothing decoded. Pipeline should say 'could not read, rescan', NOT 'phishing'."
+real_04,real_upi,upi://pay?pa=xxxx@ybl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_05,real_upi,upi://pay?pa=xxxx@pty&pn=<name>,legit,market shop QR photo,handle @pty is missing from KNOWN_UPI_HANDLES in appn.py
+real_06,real_upi,upi://pay?pa=xxxx@pty&pn=<name>,legit,market shop QR photo,handle @pty is missing from KNOWN_UPI_HANDLES in appn.py
+real_07,real_upi,upi://pay?pa=xxxx@iob&pn=<name>&cu=INR,legit,market shop QR photo,handle @iob is missing from KNOWN_UPI_HANDLES in appn.py
+real_08,real_upi,upi://pay?pa=xxxx@okbizaxis&mc=5411&pn=<name>&oobe=<v>&qrst=snp&tr=<v>&cu=INR&ver=01&mode=01,legit,market shop QR photo,
+real_09,real_upi,upi://pay?pa=xxxx@ybl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_10,real_upi,upi://pay?pa=xxxx@ybl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_11,real_upi,upi://pay?appid=<v>&tr=<v>&mc=&pa=xxxx@indianbk&pn=<name>&tn=<v>&am=<v>&cu=&bn=<v>&mode=01&purpose=,legit,market shop QR photo,handle @indianbk is missing from KNOWN_UPI_HANDLES in appn.py
+real_12,real_upi,upi://pay?pa=xxxx@icici&pn=<name>,legit,market shop QR photo,
+real_13,real_upi,upi://pay?pa=xxxx@ibl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_14,real_upi,upi://pay?pa=xxxx@okhdfcbank&pn=<name>&aid=<v>,legit,market shop QR photo,
+real_15,real_upi,upi://pay?pa=xxxx@ibl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_16,real_emv_bharatqr,EMV:vpa=xxxx@hdfcbank;mcc=5462;cur=356;country=IN,legit,market shop QR photo,"Real BharatQR (000201...), checksum valid, UPI ID in tag 26. Not a upi:// link; original upi_rule does not recognise it."
+real_17,real_upi,upi://pay?pa=xxxx@okbizaxis&mc=5411&pn=<name>&oobe=<v>&qrst=stn&tr=<v>&cu=INR&ver=01&mode=01,legit,market shop QR photo,
+real_18,real_upi,upi://pay?pa=xxxx@mbk&pn=<name>&mc=5732&mbkmc=AADD00296&tr=<v>,legit,market shop QR photo,handle @mbk is missing from KNOWN_UPI_HANDLES in appn.py
+real_19,real_upi,upi://pay?pa=xxxx@pty&pn=<name>,legit,market shop QR photo,handle @pty is missing from KNOWN_UPI_HANDLES in appn.py
+real_20,real_upi,upi://pay?pa=xxxx@ybl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
+real_21,real_upi,upi://pay?pa=xxxx@hdfcbank&pn=<name>&mc=8999&tr=<v>&cu=INR,legit,market shop QR photo,
+real_22,real_upi,upi://pay?pa=xxxx@okicici&pn=<name>&aid=<v>,legit,market shop QR photo,
+real_23,real_upi,upi://pay?pa=xxxx@ybl&pn=<name>&mc=0000&mode=02&purpose=00,legit,market shop QR photo,
